@@ -1,0 +1,399 @@
+<?xml version="1.0" ?>
+<roblox version="4">
+  <Item class_="Model" referent="RBX0">
+    <Properties>
+      <string name="Name">SpectrumKitsune</string>
+      <bool name="Archivable">true</bool>
+    </Properties>
+    <Item class="Part" referent="RBX1">
+      <Properties>
+        <string name="Name">Body</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">3, 2, 2</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Really red</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX2">
+      <Properties>
+        <string name="Name">Head</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">2.4, 2, 2</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX3">
+      <Properties>
+        <string name="Name">Snout</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1.2, 0.7, 0.7</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.7, -1.15</CoordinateFrame>
+        <BrickColor name="BrickColor">Institutional white</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX4">
+      <Properties>
+        <string name="Name">ChestCore</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1, 0.9, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.6, -1.05</CoordinateFrame>
+        <BrickColor name="BrickColor">Cyan</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX5">
+      <Properties>
+        <string name="Name">LeftWing</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1.2, 1.6, 0.5</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 2.8, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright violet</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX6">
+      <Properties>
+        <string name="Name">RightWing</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1.2, 1.6, 0.5</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 2.8, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright violet</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX7">
+      <Properties>
+        <string name="Name">Tail</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1.2, 2.2, 1.2</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 2</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright yellow</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX8">
+      <Properties>
+        <string name="Name">LeftEye</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.35, 0.35, 0.25</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -0.65, 4.3, -1</CoordinateFrame>
+        <BrickColor name="BrickColor">Black</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX9">
+      <Properties>
+        <string name="Name">RightEye</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.35, 0.35, 0.25</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 4.3, -1</CoordinateFrame>
+        <BrickColor name="BrickColor">Black</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX10">
+      <Properties>
+        <string name="Name">LeftHorn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.5, 1, 0.5</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 5.2, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright yellow</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX11">
+      <Properties>
+        <string name="Name">RightHorn</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.5, 1, 0.5</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 5.2, 0</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright yellow</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX12">
+      <Properties>
+        <string name="Name">LeftFoot</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1, 0.7, 1</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.2, -0.3</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX13">
+      <Properties>
+        <string name="Name">RightFoot</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1, 0.7, 1</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.2, -0.3</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX14">
+      <Properties>
+        <string name="Name">RearLeftFoot</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1, 0.7, 1</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 1.2, 1.1</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX15">
+      <Properties>
+        <string name="Name">RearRightFoot</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1, 0.7, 1</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 1.2, 1.1</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX16">
+      <Properties>
+        <string name="Name">TailTip</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">1.2, 0.8, 0.8</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 2.7</CoordinateFrame>
+        <BrickColor name="BrickColor">Institutional white</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX17">
+      <Properties>
+        <string name="Name">EarLeft</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.6, 1.2, 0.6</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8, 5.1, -0.2</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX18">
+      <Properties>
+        <string name="Name">EarRight</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.6, 1.2, 0.6</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 0.8, 5.1, -0.2</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX19">
+      <Properties>
+        <string name="Name">Rainbow1</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 3.5, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright red</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX20">
+      <Properties>
+        <string name="Name">Rainbow2</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 3.1, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright orange</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX21">
+      <Properties>
+        <string name="Name">Rainbow3</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 2.7, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright yellow</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX22">
+      <Properties>
+        <string name="Name">Rainbow4</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 2.3, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright green</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX23">
+      <Properties>
+        <string name="Name">Rainbow5</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 3.5, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright blue</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX24">
+      <Properties>
+        <string name="Name">Rainbow6</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 3.1, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright violet</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX25">
+      <Properties>
+        <string name="Name">Rainbow7</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 2.7, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright yellow</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+    <Item class="Part" referent="RBX26">
+      <Properties>
+        <string name="Name">Rainbow8</string>
+        <bool name="Anchored">true</bool>
+        <bool name="CanCollide">false</bool>
+        <bool name="CanTouch">false</bool>
+        <bool name="CanQuery">false</bool>
+        <Vector3 name="Size">0.3, 0.3, 0.3</Vector3>
+        <CoordinateFrame name="CFrame">1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 2.3, -0.4</CoordinateFrame>
+        <BrickColor name="BrickColor">Bright green</BrickColor>
+        <token name="Shape">0</token>
+        <float name="Transparency">0</float>
+        <bool name="CastShadow">true</bool>
+      </Properties>
+    </Item>
+  </Item>
+</roblox>
